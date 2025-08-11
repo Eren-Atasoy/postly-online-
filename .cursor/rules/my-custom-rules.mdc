@@ -1,0 +1,12 @@
+---
+description: >
+  This is a SaaS application for scheduling and automating Twitter posts. 
+  It includes a frontend user dashboard, authentication, and future Instagram/TikTok support.
+
+globs:
+  - "src/frontend/**/*"
+  - "src/backend/**/*"
+  - "README.md"
+
+alwaysApply: true
+---
